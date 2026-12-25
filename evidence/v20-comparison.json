@@ -1,0 +1,72 @@
+{
+  "reference": "b2e748febc3b584c9fc4e9e792e7e7f07359e84657f4d6079fa2054a96de387f",
+  "candidate": "b2e748febc3b584c9fc4e9e792e7e7f07359e84657f4d6079fa2054a96de387f",
+  "classification": "UNCHANGED_SELECTED_OBSERVATIONS",
+  "rows": [
+    {
+      "id": "chain",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0x646d114e693fe58d4b64354448e415833f0c0312430969fddc72d50cc92a8385",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0xe7e60b5c7edd591ef69f7d05f77c56829ae9f7dc0b32d6fdecb02a1c61bfb93b",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0xcb02b80e544b56c5c9bfc2d103e8b8d0da697ebc800519eb4376b0b038c4083c",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0xbd511feb606f44fb780060d4678c0916139b46894d9ba0e2fa69160e52422655",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0x12d1e4c020c8b56819d9f6010e82c4e8a8c1855aebfb0bcdab9c2a8a013f2c90",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0x433f2c803f3dbb3b1d9090b3da848f7b7e35304346cafb9ab753a4d90601b276",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0xd8cffa8f41120ec583f1a85e49738128587b06d8745d1721c6dc69e4feca8e25",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "tx:0x74914d0c0fbb4b3f53bc7e68cd0099d50da1cfbb77f2341cc89be3dde5a7d85d",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "header:0x4ff4d4c77436813541fb549536d556b57bef729da1dad75a73853e8e755c8d4b",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "header:0x96c13d5623f8f57f3eb1b33c38ce8b8385795ec2d53777566e51e03f67306ca1",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "header:0x71e6c996270a2df805ca41d1748b9b507a1c266b97ddbb19077ef1ea8ec6f1fd",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "code:0x6d043014972b87406c4757a5f2d655a24e0b0af9",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "code:0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "code:0xadd644af3a868ef4165e04ca5eac280ab5819be3",
+      "status": "UNCHANGED_OBSERVATION"
+    },
+    {
+      "id": "code:0xcc803eb81b7cf3a71dbf17d25e342e45f17be209",
+      "status": "UNCHANGED_OBSERVATION"
+    }
+  ],
+  "scope": "Comparison at fixed historic coordinates only. Changed observation is not proof of actual upgrade or malicious activity."
+}

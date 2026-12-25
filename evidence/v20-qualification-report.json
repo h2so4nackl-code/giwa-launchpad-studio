@@ -1,0 +1,472 @@
+{
+  "studioVersion": "20.0.0",
+  "classification": "BOUNDED_OBSERVATIONS_MATCHED",
+  "scope": "Historical GIWA Sepolia selected observations, same RPC operator; no cryptographic inclusion, bytecode source authentication, fee completeness, current deployment readiness or transaction execution.",
+  "dossierDigest": "27fa1264579cf91ae21c2c6de5b006c436342501158fb68189322d94a3aabd03",
+  "captureDigest": "b2e748febc3b584c9fc4e9e792e7e7f07359e84657f4d6079fa2054a96de387f",
+  "observedCount": 16,
+  "expectedCount": 16,
+  "rows": [
+    {
+      "id": "chain",
+      "status": "MATCHED",
+      "detail": {
+        "chain": 91342
+      }
+    },
+    {
+      "id": "tx:0x646d114e693fe58d4b64354448e415833f0c0312430969fddc72d50cc92a8385",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "588319",
+        "gasUsed": "485248",
+        "executionFeeRaw": "131016960",
+        "valueRaw": "0",
+        "nonce": "2092",
+        "inputBytes": 2212,
+        "selector": "0x99da4ed4",
+        "inputDigest": "0xa13038304b00bf8d15ffa548d06bd90f5eeb972d928bca32a290d89919b310e6"
+      }
+    },
+    {
+      "id": "tx:0xe7e60b5c7edd591ef69f7d05f77c56829ae9f7dc0b32d6fdecb02a1c61bfb93b",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "1683870",
+        "gasUsed": "1389607",
+        "executionFeeRaw": "373804283",
+        "valueRaw": "0",
+        "nonce": "2093",
+        "inputBytes": 516,
+        "selector": "0x697511bc",
+        "inputDigest": "0xede96856073e08faaf37cc039f5dc05803df51b5f95d164b4e264c3c44e63583"
+      }
+    },
+    {
+      "id": "tx:0xcb02b80e544b56c5c9bfc2d103e8b8d0da697ebc800519eb4376b0b038c4083c",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "360306",
+        "gasUsed": "285664",
+        "executionFeeRaw": "77700608",
+        "valueRaw": "0",
+        "nonce": "2095",
+        "inputBytes": 196,
+        "selector": "0xe955c786",
+        "inputDigest": "0x66a0f39db31046c91a7f7c1953f54a30810e0dbc711125d35c920c1735397a4b"
+      }
+    },
+    {
+      "id": "tx:0xbd511feb606f44fb780060d4678c0916139b46894d9ba0e2fa69160e52422655",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "273442",
+        "gasUsed": "214409",
+        "executionFeeRaw": "58748066",
+        "valueRaw": "0",
+        "nonce": "2097",
+        "inputBytes": 196,
+        "selector": "0xe955c786",
+        "inputDigest": "0xdecd91a22a15639f6c4b182330b2e04401710203743d3183208ea428de1b4a18"
+      }
+    },
+    {
+      "id": "tx:0x12d1e4c020c8b56819d9f6010e82c4e8a8c1855aebfb0bcdab9c2a8a013f2c90",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "283954",
+        "gasUsed": "227832",
+        "executionFeeRaw": "61058976",
+        "valueRaw": "0",
+        "nonce": "2099",
+        "inputBytes": 196,
+        "selector": "0xe955c786",
+        "inputDigest": "0x3d52ff20fdfc978307dd60e9d19f5f70ae3f81dac32be0a1a4bbe58979450493"
+      }
+    },
+    {
+      "id": "tx:0x433f2c803f3dbb3b1d9090b3da848f7b7e35304346cafb9ab753a4d90601b276",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "2783212",
+        "gasUsed": "1911873",
+        "executionFeeRaw": "516205710",
+        "valueRaw": "0",
+        "nonce": "2100",
+        "inputBytes": 4,
+        "selector": "0x8fd3ab80",
+        "inputDigest": "0xa6a416322ca0d18d3f9341147258fc0902125d5fc6af965b607a1f4a3287ca3c"
+      }
+    },
+    {
+      "id": "tx:0xd8cffa8f41120ec583f1a85e49738128587b06d8745d1721c6dc69e4feca8e25",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "323196",
+        "gasUsed": "255222",
+        "executionFeeRaw": "68144274",
+        "valueRaw": "0",
+        "nonce": "2102",
+        "inputBytes": 164,
+        "selector": "0xb26aefb9",
+        "inputDigest": "0xda5dc98fac1a52faa99606cdc05e5018b248067a4419e76752ca88c0f50bedd0"
+      }
+    },
+    {
+      "id": "tx:0x74914d0c0fbb4b3f53bc7e68cd0099d50da1cfbb77f2341cc89be3dde5a7d85d",
+      "status": "MATCHED",
+      "detail": {
+        "gasLimit": "386798",
+        "gasUsed": "307396",
+        "executionFeeRaw": "82382128",
+        "valueRaw": "0",
+        "nonce": "2104",
+        "inputBytes": 164,
+        "selector": "0xb26aefb9",
+        "inputDigest": "0x0fe2e31f85e20bc35191658a602c32067f17857a7155e1bc5e3fd84d28f8f60d"
+      }
+    },
+    {
+      "id": "header:0x4ff4d4c77436813541fb549536d556b57bef729da1dad75a73853e8e755c8d4b",
+      "status": "MATCHED",
+      "detail": {
+        "block": "40471009",
+        "hash": "0x4ff4d4c77436813541fb549536d556b57bef729da1dad75a73853e8e755c8d4b",
+        "transactionCount": 96
+      }
+    },
+    {
+      "id": "header:0x96c13d5623f8f57f3eb1b33c38ce8b8385795ec2d53777566e51e03f67306ca1",
+      "status": "MATCHED",
+      "detail": {
+        "block": "40471062",
+        "hash": "0x96c13d5623f8f57f3eb1b33c38ce8b8385795ec2d53777566e51e03f67306ca1",
+        "transactionCount": 15
+      }
+    },
+    {
+      "id": "header:0x71e6c996270a2df805ca41d1748b9b507a1c266b97ddbb19077ef1ea8ec6f1fd",
+      "status": "MATCHED",
+      "detail": {
+        "block": "40471204",
+        "hash": "0x71e6c996270a2df805ca41d1748b9b507a1c266b97ddbb19077ef1ea8ec6f1fd",
+        "transactionCount": 48
+      }
+    },
+    {
+      "id": "code:0x6d043014972b87406c4757a5f2d655a24e0b0af9",
+      "status": "MATCHED",
+      "detail": {
+        "byteLength": 17220,
+        "digest": "0xd74516d51f2d02dba03d09828ecfa1bcbca363b295765cf57f8c07401826b257",
+        "status": "NONEMPTY_AT_OBSERVED_BLOCK"
+      }
+    },
+    {
+      "id": "code:0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "status": "MATCHED",
+      "detail": {
+        "byteLength": 45,
+        "digest": "0xd85da5cb26939dccbb4da7bf6dbce1768c8e983f54464139a20bfe2d96957749",
+        "status": "NONEMPTY_AT_OBSERVED_BLOCK"
+      }
+    },
+    {
+      "id": "code:0xadd644af3a868ef4165e04ca5eac280ab5819be3",
+      "status": "MATCHED",
+      "detail": {
+        "byteLength": 4401,
+        "digest": "0xdb5e4bb300c932111ac68fe35f79752b6532217abecd31535ac7e59b06eda010",
+        "status": "NONEMPTY_AT_OBSERVED_BLOCK"
+      }
+    },
+    {
+      "id": "code:0xcc803eb81b7cf3a71dbf17d25e342e45f17be209",
+      "status": "MATCHED",
+      "detail": {
+        "byteLength": 45,
+        "digest": "0xf6d734fd70de98059728212da53b68331a7585d60ca214aa0c42bbbbf3306623",
+        "status": "NONEMPTY_AT_OBSERVED_BLOCK"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "hash": "0xa7f4b82a46295808dfe8b00a9c394bafb8cd546ce8083bea89962ef13a5639ff",
+      "block": "36778823",
+      "index": 1,
+      "status": "success",
+      "logs": 41
+    },
+    {
+      "hash": "0x646d114e693fe58d4b64354448e415833f0c0312430969fddc72d50cc92a8385",
+      "block": "40471009",
+      "index": 87,
+      "status": "success",
+      "logs": 3
+    },
+    {
+      "hash": "0xe7e60b5c7edd591ef69f7d05f77c56829ae9f7dc0b32d6fdecb02a1c61bfb93b",
+      "block": "40471062",
+      "index": 12,
+      "status": "success",
+      "logs": 10
+    },
+    {
+      "hash": "0xcb02b80e544b56c5c9bfc2d103e8b8d0da697ebc800519eb4376b0b038c4083c",
+      "block": "40471204",
+      "index": 34,
+      "status": "success",
+      "logs": 8
+    },
+    {
+      "hash": "0xbd511feb606f44fb780060d4678c0916139b46894d9ba0e2fa69160e52422655",
+      "block": "40471349",
+      "index": 13,
+      "status": "success",
+      "logs": 8
+    },
+    {
+      "hash": "0x12d1e4c020c8b56819d9f6010e82c4e8a8c1855aebfb0bcdab9c2a8a013f2c90",
+      "block": "40471496",
+      "index": 2,
+      "status": "success",
+      "logs": 9
+    },
+    {
+      "hash": "0x433f2c803f3dbb3b1d9090b3da848f7b7e35304346cafb9ab753a4d90601b276",
+      "block": "40471573",
+      "index": 6,
+      "status": "success",
+      "logs": 61
+    },
+    {
+      "hash": "0xd8cffa8f41120ec583f1a85e49738128587b06d8745d1721c6dc69e4feca8e25",
+      "block": "40471746",
+      "index": 12,
+      "status": "success",
+      "logs": 7
+    },
+    {
+      "hash": "0x74914d0c0fbb4b3f53bc7e68cd0099d50da1cfbb77f2341cc89be3dde5a7d85d",
+      "block": "40471909",
+      "index": 31,
+      "status": "success",
+      "logs": 7
+    },
+    {
+      "hash": "0xd53386a278eacc29c4cf0f43c81898bf30ea9c2cc4dfd973c62174e6e2c3db49",
+      "block": "40471987",
+      "index": 16,
+      "status": "success",
+      "logs": 3
+    },
+    {
+      "hash": "0xaacaf278dfcd58f3ecc9bdfe7255d60f6fc9c2799aefc623bc5c7d98857ca23d",
+      "block": "40472064",
+      "index": 6,
+      "status": "success",
+      "logs": 3
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "block": "40472147",
+      "index": 85,
+      "status": "success",
+      "logs": 6
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "block": "40472461",
+      "index": 20,
+      "status": "success",
+      "logs": 6
+    }
+  ],
+  "logCount": 172,
+  "coverage": [
+    {
+      "emitter": "0x089163706d9956d7baecedf4eab4ad6cce7ca2d6",
+      "role": "documented position manager",
+      "total": 19,
+      "decoded": 19
+    },
+    {
+      "emitter": "0x10b3cc2fc981277ada576891cf649d0aba768b06",
+      "role": "UNPINNED",
+      "total": 7,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x1d296f4cf59b378414ba347bd20bae49b0dff04c",
+      "role": "UNPINNED",
+      "total": 1,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x1ef92a6a9bb4bbed2b385dd5e688f88e7965bcf8",
+      "role": "UNPINNED",
+      "total": 13,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x1fd82a1beaff168bdefc790eb0f1a50f7c53b978",
+      "role": "UNPINNED",
+      "total": 3,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x35353a2dab7426eccae6f5fb267702a542ab68fa",
+      "role": "SDK launch factory",
+      "total": 4,
+      "decoded": 1
+    },
+    {
+      "emitter": "0x414be4a093fdfd7292dca95c4d6fdd3905ee6800",
+      "role": "SDK fee vault",
+      "total": 17,
+      "decoded": 17
+    },
+    {
+      "emitter": "0x4200000000000000000000000000000000000006",
+      "role": "documented WETH token",
+      "total": 30,
+      "decoded": 30
+    },
+    {
+      "emitter": "0x4dd884649fb2dab27b918cd3e875cf934a6ffc78",
+      "role": "UNPINNED",
+      "total": 1,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x56f05c4514e426307bf3f7f20417ddc90698bf32",
+      "role": "UNPINNED",
+      "total": 3,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x6818a34e8590024129ea5ccc91a9bf65849e59af",
+      "role": "UNPINNED",
+      "total": 1,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x6d043014972b87406c4757a5f2d655a24e0b0af9",
+      "role": "SDK config registry",
+      "total": 3,
+      "decoded": 2
+    },
+    {
+      "emitter": "0x71fea1fb18647986c4e02d0d06bfb6dd2491f6fe",
+      "role": "UNPINNED",
+      "total": 2,
+      "decoded": 0
+    },
+    {
+      "emitter": "0x9ebd78f3839996014238728b4c9c2f2a4e6759cb",
+      "role": "UNPINNED",
+      "total": 1,
+      "decoded": 0
+    },
+    {
+      "emitter": "0xadd644af3a868ef4165e04ca5eac280ab5819be3",
+      "role": "UNPINNED",
+      "total": 2,
+      "decoded": 0
+    },
+    {
+      "emitter": "0xc0fc168ded39da53c11d5082d9303216c3c37375",
+      "role": "UNPINNED",
+      "total": 2,
+      "decoded": 0
+    },
+    {
+      "emitter": "0xcc803eb81b7cf3a71dbf17d25e342e45f17be209",
+      "role": "documented KGPT curve",
+      "total": 11,
+      "decoded": 6
+    },
+    {
+      "emitter": "0xd912fa18061e5665136ae5dbc002ada0fc0d3c28",
+      "role": "documented KGPT pool",
+      "total": 25,
+      "decoded": 12
+    },
+    {
+      "emitter": "0xe07348c01f9d8d67464cf62827f96832d4ad52d7",
+      "role": "UNPINNED",
+      "total": 5,
+      "decoded": 0
+    },
+    {
+      "emitter": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "role": "documented KGPT token",
+      "total": 19,
+      "decoded": 19
+    },
+    {
+      "emitter": "0xf1a0f23036aae88eececd1d9205dd78c388fe263",
+      "role": "SDK graduation adapter",
+      "total": 3,
+      "decoded": 1
+    }
+  ],
+  "payments": [
+    {
+      "hash": "0xaacaf278dfcd58f3ecc9bdfe7255d60f6fc9c2799aefc623bc5c7d98857ca23d",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "20408163",
+      "source": "FEE_VAULT",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "2999999",
+      "source": "LP",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "29999",
+      "source": "LP",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    },
+    {
+      "hash": "0xd53386a278eacc29c4cf0f43c81898bf30ea9c2cc4dfd973c62174e6e2c3db49",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "7232101895479",
+      "source": "FEE_VAULT",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "4999999",
+      "source": "LP",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "49999",
+      "source": "LP",
+      "matchedTransferCount": 1,
+      "status": "CORROBORATED"
+    }
+  ],
+  "reportDigest": "1e426a3db57083f07246a27c059bd75abfaf5ec262568be42d7d8ec0785dea0e"
+}

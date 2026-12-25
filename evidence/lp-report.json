@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "kind": "lp-claims",
+  "captureSHA256": "374655952c08811acf655d1dddb6260983bb5ff77c1aa7389f92b267a50f0c50",
+  "observedAt": "2026-12-25T04:50:51.563Z",
+  "sourceReference": "https://github.com/AmmoraLabs/ammora-examples/blob/f3867bb41b34515b4b816641e19a657303497345/docs/FRESH-PARTNER-GIWA-039.md",
+  "classification": "MATCHED_CAPTURE",
+  "coverage": {
+    "requests": 26,
+    "expected": 26,
+    "matchedStages": 10,
+    "expectedStages": 10,
+    "verifiedPayments": 4
+  },
+  "scope": "Two documented KGPT concentrated LP claims only. No simulated claim, new transaction, or entitlement inference. Single official GIWA operator RPC observations; receipt coordinates and reported finality only, not a receipt-trie, consensus or archive state proof. No wallet or new transactions.",
+  "stages": [
+    {
+      "id": "lp35.receipt",
+      "status": "MATCHED",
+      "details": {
+        "transaction": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+        "block": "40472147",
+        "blockHash": "0x50419b352ba43b221780c65f538235a78f7894efd9758d3d9105807210154e22",
+        "manager": "0x089163706d9956d7baeCeDF4eAb4aD6CcE7Ca2D6",
+        "tokenId": "35",
+        "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+        "baseRaw": "49999",
+        "quoteRaw": "4999999",
+        "eventIndex": "33"
+      }
+    },
+    {
+      "id": "lp35.transfers",
+      "status": "MATCHED",
+      "details": {
+        "asset0": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+        "net0Raw": "49999",
+        "asset1": "0x4200000000000000000000000000000000000006",
+        "net1Raw": "4999999"
+      }
+    },
+    {
+      "id": "lp35.balances",
+      "status": "MATCHED",
+      "details": {
+        "asset0": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+        "before0Raw": "1000030188932",
+        "after0Raw": "1000030238931",
+        "received0Raw": "49999",
+        "asset1": "0x4200000000000000000000000000000000000006",
+        "before1Raw": "3347160099390078",
+        "after1Raw": "3347160104390077",
+        "received1Raw": "4999999",
+        "scope": "Block-balance corroboration, not individual transaction state proof"
+      }
+    },
+    {
+      "id": "lp35.position",
+      "status": "MATCHED",
+      "details": {
+        "owner": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+        "pool": "0xD912Fa18061E5665136AE5dBc002aDa0fc0D3c28",
+        "positionId": "2",
+        "unlockedRaw": "0",
+        "vestedRaw": "0",
+        "permanentLockedRaw": "1660424769105735575315338649401",
+        "feeBaseStoredBeforeRaw": "0",
+        "feeBaseStoredAfterRaw": "0",
+        "feeQuoteStoredBeforeRaw": "0",
+        "feeQuoteStoredAfterRaw": "0",
+        "scope": "Stored fee fields are not necessarily full accrued entitlement. Sampled principal state unchanged; no inference about future withdrawal rights."
+      }
+    },
+    {
+      "id": "lp35.recheck",
+      "status": "MATCHED",
+      "details": {
+        "block": "40472147",
+        "hash": "0x50419b352ba43b221780c65f538235a78f7894efd9758d3d9105807210154e22"
+      }
+    },
+    {
+      "id": "lp37.receipt",
+      "status": "MATCHED",
+      "details": {
+        "transaction": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+        "block": "40472461",
+        "blockHash": "0xf68a821a776568e61044ff106972bc7b77a99d91882fd74d09936a42fe3a7633",
+        "manager": "0x089163706d9956d7baeCeDF4eAb4aD6CcE7Ca2D6",
+        "tokenId": "37",
+        "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+        "baseRaw": "29999",
+        "quoteRaw": "2999999",
+        "eventIndex": "26"
+      }
+    },
+    {
+      "id": "lp37.transfers",
+      "status": "MATCHED",
+      "details": {
+        "asset0": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+        "net0Raw": "29999",
+        "asset1": "0x4200000000000000000000000000000000000006",
+        "net1Raw": "2999999"
+      }
+    },
+    {
+      "id": "lp37.balances",
+      "status": "MATCHED",
+      "details": {
+        "asset0": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+        "before0Raw": "1000030238931",
+        "after0Raw": "1000030268930",
+        "received0Raw": "29999",
+        "asset1": "0x4200000000000000000000000000000000000006",
+        "before1Raw": "3347160104390077",
+        "after1Raw": "3347160107390076",
+        "received1Raw": "2999999",
+        "scope": "Block-balance corroboration, not individual transaction state proof"
+      }
+    },
+    {
+      "id": "lp37.position",
+      "status": "MATCHED",
+      "details": {
+        "owner": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+        "pool": "0xD912Fa18061E5665136AE5dBc002aDa0fc0D3c28",
+        "positionId": "1",
+        "unlockedRaw": "0",
+        "vestedRaw": "0",
+        "permanentLockedRaw": "996254861463441345189203189641",
+        "feeBaseStoredBeforeRaw": "0",
+        "feeBaseStoredAfterRaw": "0",
+        "feeQuoteStoredBeforeRaw": "0",
+        "feeQuoteStoredAfterRaw": "0",
+        "scope": "Stored fee fields are not necessarily full accrued entitlement. Sampled principal state unchanged; no inference about future withdrawal rights."
+      }
+    },
+    {
+      "id": "lp37.recheck",
+      "status": "MATCHED",
+      "details": {
+        "block": "40472461",
+        "hash": "0xf68a821a776568e61044ff106972bc7b77a99d91882fd74d09936a42fe3a7633"
+      }
+    }
+  ],
+  "verifiedPayments": [
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "block": "40472147",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "asset": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+      "raw": "49999",
+      "source": "LP",
+      "position": "35",
+      "eventIndex": 33
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "block": "40472147",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "raw": "4999999",
+      "source": "LP",
+      "position": "35",
+      "eventIndex": 33
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "block": "40472461",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "asset": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+      "raw": "29999",
+      "source": "LP",
+      "position": "37",
+      "eventIndex": 26
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "block": "40472461",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "raw": "2999999",
+      "source": "LP",
+      "position": "37",
+      "eventIndex": 26
+    }
+  ]
+}

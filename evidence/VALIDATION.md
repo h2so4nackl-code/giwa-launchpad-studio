@@ -1,0 +1,6 @@
+GIWA Launchpad Studio 0.2.0, 25 December 2026.
+- Prior 16 Configs freshly read at block 44827131; all immutable fields, enabled status and policy metadata unchanged relative to the original 44825043 sample (asOfBlock excluded). Single official RPC, SDK 12-confirmation policy.
+- Two RPCs (one operator) both reported finalized 44826222, same hash. SDK core bindings checked on both, matching nextConfigId=222 and exact snapshots #12–#15; block hash rechecked. 84 strictly read-only requests. 4/4 observed match; 12 NOT_RECHECKED. Full 24 sample capture was refused due to primary RPC rate limit; no full accepted capture.
+- 37 local core tests + 2 simulated DOM bundle tests = 39/39. TypeScript check includes Node refresh CLI; clean install with scripts disabled; browser offline bundle smoke tests. Real visual browser unavailable as in v0.1.
+- Earlier single-capture script and first unpaced full run are historical evidence. Final CLI uses global pacing and no automatic retries. Source change after pilot launch only adjusted the TypeScript wrapper's type representation, preserving request guard and behavior.
+- No transaction, wallet, signature, Mainnet operation, public deployment or actual collected fees.

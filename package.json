@@ -1,0 +1,38 @@
+{
+  "name": "giwa-launchpad-studio",
+  "private": true,
+  "version": "20.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "refresh": "node --import tsx scripts/refresh.ts",
+    "lifecycle:refresh": "node --import tsx scripts/lifecycle-refresh.ts",
+    "lifecycle:replay": "node --import tsx scripts/lifecycle-replay.ts",
+    "verify": "npm run typecheck && npm run build && npm test && node --test tests/bundle.test.cjs",
+    "compounding:refresh": "node --import tsx scripts/fixed-refresh.ts",
+    "receipt:screen": "node --import tsx scripts/receipt-screen.ts",
+    "lp:refresh": "node --import tsx scripts/lp-refresh.ts",
+    "workbench": "node --import tsx scripts/workbench.ts",
+    "dossier": "node --import tsx scripts/dossier.ts",
+    "logs:probe": "node --import tsx scripts/log-probes.ts",
+    "qualification": "node --import tsx scripts/qualification.ts",
+    "qualification:capture": "node --import tsx scripts/qualification-capture.ts",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "dependencies": {
+    "@ammora-protocol/sdk": "0.4.3",
+    "viem": "2.55.18"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "tsx": "4.23.12",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "ws": "8.23.0"
+  }
+}

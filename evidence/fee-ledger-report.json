@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "kind": "fee-ledger",
+  "classification": "OBSERVED_SAMPLE_MATCHED",
+  "sources": [
+    {
+      "kind": "lifecycle",
+      "digest": "68fd4f757d52d2f3cbee24d6525f2297ebe11157833e62dca080619f5d3f65d4",
+      "status": "MATCHED_CAPTURE",
+      "payments": 2
+    },
+    {
+      "kind": "lp-claims",
+      "digest": "374655952c08811acf655d1dddb6260983bb5ff77c1aa7389f92b267a50f0c50",
+      "status": "MATCHED_CAPTURE",
+      "payments": 4
+    }
+  ],
+  "rows": [
+    {
+      "hash": "0xaacaf278dfcd58f3ecc9bdfe7255d60f6fc9c2799aefc623bc5c7d98857ca23d",
+      "block": "40472064",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "20408163",
+      "source": "FEE_VAULT"
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "block": "40472461",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "raw": "2999999",
+      "source": "LP",
+      "position": "37",
+      "eventIndex": 26
+    },
+    {
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "block": "40472461",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "raw": "29999",
+      "source": "LP",
+      "position": "37",
+      "eventIndex": 26
+    },
+    {
+      "hash": "0xd53386a278eacc29c4cf0f43c81898bf30ea9c2cc4dfd973c62174e6e2c3db49",
+      "block": "40471987",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "raw": "7232101895479",
+      "source": "FEE_VAULT"
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "block": "40472147",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "asset": "0x4200000000000000000000000000000000000006",
+      "raw": "4999999",
+      "source": "LP",
+      "position": "35",
+      "eventIndex": 33
+    },
+    {
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "block": "40472147",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "raw": "49999",
+      "source": "LP",
+      "position": "35",
+      "eventIndex": 33
+    }
+  ],
+  "duplicates": 0,
+  "conflicts": [],
+  "observedSubtotals": [
+    {
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "source": "FEE_VAULT",
+      "raw": "7232101895479",
+      "count": 1
+    },
+    {
+      "asset": "0x4200000000000000000000000000000000000006",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "source": "LP",
+      "raw": "7999998",
+      "count": 2
+    },
+    {
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "source": "FEE_VAULT",
+      "raw": "20408163",
+      "count": 1
+    },
+    {
+      "asset": "0xefd0b74cb733534d6554894c0fdf5931a711bcfb",
+      "recipient": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "source": "LP",
+      "raw": "79998",
+      "count": 2
+    }
+  ],
+  "scope": "Deduplicated observed testnet payments only, grouped by recipient, asset and source. No conversion or fiat value; WETH FeeVault aggregate is never per-launch revenue. No completeness claim for all trades/fees, no user income, no entitlement inference. Incomplete/conflicting sources excluded from subtotals."
+}

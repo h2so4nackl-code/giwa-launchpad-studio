@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "compounding",
+  "captureSHA256": "c518435cc7c19f3e0a588b23939e89a90ac4a64a8bd49a9eee6862975b545d30",
+  "observedAt": "2026-12-25T04:48:41.364Z",
+  "sourceReference": "https://docs.ammora.org/guides/validation",
+  "classification": "MATCHED_CAPTURE",
+  "coverage": {
+    "requests": 17,
+    "expected": 17,
+    "matchedStages": 5,
+    "expectedStages": 5
+  },
+  "scope": "Documented compounding migration fixture only. Distinct curve/adapter from KGPT auto-route. Single official GIWA operator RPC observations; receipt coordinates and reported finality only, not a receipt-trie, consensus or archive state proof. No wallet or new transactions.",
+  "stages": [
+    {
+      "id": "migrationReceipt",
+      "status": "MATCHED",
+      "details": {
+        "transaction": "0xa7f4b82a46295808dfe8b00a9c394bafb8cd546ce8083bea89962ef13a5639ff",
+        "block": "36778823",
+        "blockHash": "0x3dab8e5ea1c5ccdaac58e415cf3a4ec9d71db9581103ff8fd25f2f761dfabc69",
+        "canonicalPool": "0x1EF92A6a9BB4bBed2b385Dd5E688F88e7965BCf8",
+        "baseRaw": "155258092307693",
+        "quoteRaw": "6487000000000000000",
+        "liquidityRaw": "585421669983994429325597176758456884",
+        "configId": "1"
+      }
+    },
+    {
+      "id": "readyBefore",
+      "status": "MATCHED",
+      "details": {
+        "status": "2 / ReadyToMigrate",
+        "block": "36778822",
+        "pool": "0x0000000000000000000000000000000000000000",
+        "conclusion": "Readiness alone is not migration"
+      }
+    },
+    {
+      "id": "registeredAfter",
+      "status": "MATCHED",
+      "details": {
+        "status": "3 / Migrated",
+        "pool": "0x1EF92A6a9BB4bBed2b385Dd5E688F88e7965BCf8",
+        "adapter": "0x6818A34e8590024129eA5cCc91a9bf65849E59af",
+        "block": "36778823"
+      }
+    },
+    {
+      "id": "assetPair",
+      "status": "MATCHED",
+      "details": {
+        "baseToken": "0x10B3Cc2fc981277Ada576891CF649D0ABA768B06",
+        "quoteToken": "0x4200000000000000000000000000000000000006"
+      }
+    },
+    {
+      "id": "recheck",
+      "status": "MATCHED",
+      "details": {
+        "block": "36778823",
+        "hash": "0x3dab8e5ea1c5ccdaac58e415cf3a4ec9d71db9581103ff8fd25f2f761dfabc69"
+      }
+    }
+  ]
+}

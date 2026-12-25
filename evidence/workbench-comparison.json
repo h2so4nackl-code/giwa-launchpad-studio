@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "kind": "case-comparison",
+  "base": "0e5bab36cda97c424ec69ee4cff2532e4dea69cbee56e112ac05b56e57b959eb",
+  "candidate": "cfae87e01e3639b7c2554000bf93f8d6402d005daee443c94d275d2e8582a053",
+  "baseClassification": "OBSERVED_SCOPE_MATCHED",
+  "candidateClassification": "INCOMPLETE_OR_REFUSED",
+  "changes": [
+    {
+      "kind": "lifecycle",
+      "base": {
+        "status": "MATCHED_CAPTURE",
+        "digest": "68fd4f757d52d2f3cbee24d6525f2297ebe11157833e62dca080619f5d3f65d4"
+      },
+      "candidate": {
+        "status": "MATCHED_CAPTURE",
+        "digest": "68fd4f757d52d2f3cbee24d6525f2297ebe11157833e62dca080619f5d3f65d4"
+      },
+      "status": "UNCHANGED_CAPTURE"
+    },
+    {
+      "kind": "compounding",
+      "base": {
+        "status": "MATCHED_CAPTURE",
+        "digest": "c518435cc7c19f3e0a588b23939e89a90ac4a64a8bd49a9eee6862975b545d30"
+      },
+      "candidate": {
+        "status": "MISSING"
+      },
+      "status": "DIFFERENT_OR_MISSING_CAPTURE"
+    },
+    {
+      "kind": "lp-claims",
+      "base": {
+        "status": "MATCHED_CAPTURE",
+        "digest": "374655952c08811acf655d1dddb6260983bb5ff77c1aa7389f92b267a50f0c50"
+      },
+      "candidate": {
+        "status": "MISSING"
+      },
+      "status": "DIFFERENT_OR_MISSING_CAPTURE"
+    },
+    {
+      "kind": "receipt-screen",
+      "base": {
+        "status": "ALL_RECEIPTS_MATCHED",
+        "digest": "2266978cbbe4f7a25e1cd3bcf218d1f532b6137685e8f4f8eadf619364534c86"
+      },
+      "candidate": {
+        "status": "MISSING"
+      },
+      "status": "DIFFERENT_OR_MISSING_CAPTURE"
+    }
+  ],
+  "scope": "Digest and classification comparison only; differing sample coverage is not a chain regression."
+}

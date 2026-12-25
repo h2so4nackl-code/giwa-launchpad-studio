@@ -1,0 +1,17 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {bundledReceiptScreen,inspectScreen,validatedHashes} from '../src/screen.js';
+import {seal} from '../src/receipt-core.js';
+import {compounding} from '../src/compounding.js';
+const env=bundledReceiptScreen();const body=()=>JSON.parse(env.payload);const other='0x'+'1'.repeat(64);
+test('screen replays actual historical compounding receipt projection',()=>{const r=inspectScreen(env);assert.equal(r.classification,'ALL_RECEIPTS_MATCHED');assert.equal(r.coverage.success,1);assert.equal(r.rows[0].hash,compounding.hash);assert.match(r.scope,/not proof/)});
+test('input hash bounds and duplicate normalization',()=>{assert.throws(()=>validatedHashes([]),/1–8/);assert.throws(()=>validatedHashes(Array(9).fill(other)),/1–8/);assert.throws(()=>validatedHashes([other,other.toUpperCase().replace('0X','0x')]),/Duplicate/);assert.throws(()=>validatedHashes(['0x1']),/valid/)});
+test('multi-hash partial coverage remains explicit',()=>{const b=body();b.hashes.push(other);const r=inspectScreen(seal(b));assert.equal(r.classification,'INCOMPLETE_OR_REFUSED');assert.equal(r.coverage.unobserved,1)});
+test('unexpected row or extra input field refused',()=>{const b=body();b.rows[0].wrong='x';assert.throws(()=>inspectScreen(seal(b)),/unsupported row/)});
+test('wrong network refused',()=>{const b=body();b.chainId='0x1';assert.equal(inspectScreen(seal(b)).coverage.refused,1)});
+test('receipt reorg or wrong transaction index refused',()=>{let b=body();b.rows[0].recheck.hash=other;assert.equal(inspectScreen(seal(b)).coverage.refused,1);b=body();b.rows[0].receipt.transactionIndex='0xffff';assert.equal(inspectScreen(seal(b)).coverage.refused,1)});
+test('missing recheck cannot pass',()=>{const b=body();delete b.rows[0].recheck;assert.equal(inspectScreen(seal(b)).coverage.unobserved,1)});
+test('unknown receipt status cannot be success',()=>{const b=body();b.rows[0].receipt.status='0x2';assert.equal(inspectScreen(seal(b)).coverage.refused,1)});
+test('reverted receipt with retained logs is contradictory',()=>{const b=body();b.rows[0].receipt.status='0x0';assert.equal(inspectScreen(seal(b)).coverage.refused,1)});
+test('synthetic reverted receipt with no logs labelled reverted, never successful',()=>{const b=body();b.provenance='synthetic negative control';b.rows[0].receipt.status='0x0';b.rows[0].receipt.logs=[];const r=inspectScreen(seal(b));assert.equal(r.coverage.reverted,1);assert.equal(r.coverage.success,0)});
+test('wrong emitter or forged log coordinate prevents match',()=>{const b=body();b.rows[0].receipt.logs[0].transactionHash=other;assert.equal(inspectScreen(seal(b)).coverage.refused,1)});
+test('duplicate tx hashes not counted twice even with rehash',()=>{const b=body();b.hashes.push(b.hashes[0]);assert.throws(()=>inspectScreen(seal(b)),/Duplicate/)});

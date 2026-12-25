@@ -1,0 +1,51 @@
+{
+  "source": "https://github.com/AmmoraLabs/ammora-examples/blob/f3867bb41b34515b4b816641e19a657303497345/docs/FRESH-PARTNER-GIWA-039.md",
+  "rows": [
+    {
+      "id": "lp35",
+      "hash": "0xe99284ddf00ea057c51c1442a406e2459e4318d230bc66edc6304038ad429993",
+      "blockNumber": "40472147",
+      "blockHash": "0x50419b352ba43b221780c65f538235a78f7894efd9758d3d9105807210154e22",
+      "tokenId": "35",
+      "logIndex": 33,
+      "transactionIndex": 85,
+      "manager": "0x089163706d9956d7baeCeDF4eAb4aD6CcE7Ca2D6",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "owner": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "pool": "0xD912Fa18061E5665136AE5dBc002aDa0fc0D3c28",
+      "assets": [
+        {
+          "token": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+          "amountRaw": "49999"
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "amountRaw": "4999999"
+        }
+      ]
+    },
+    {
+      "id": "lp37",
+      "hash": "0xcff24c987fc1ff3a37d6907aaa2d09f17b9d6a8715909c53366d4356c5328ef3",
+      "blockNumber": "40472461",
+      "blockHash": "0xf68a821a776568e61044ff106972bc7b77a99d91882fd74d09936a42fe3a7633",
+      "tokenId": "37",
+      "logIndex": 26,
+      "transactionIndex": 20,
+      "manager": "0x089163706d9956d7baeCeDF4eAb4aD6CcE7Ca2D6",
+      "recipient": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "owner": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "pool": "0xD912Fa18061E5665136AE5dBc002aDa0fc0D3c28",
+      "assets": [
+        {
+          "token": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+          "amountRaw": "29999"
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "amountRaw": "2999999"
+        }
+      ]
+    }
+  ]
+}

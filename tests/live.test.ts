@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseCapture,compareCaptures,envelope,collect,rpcUrls,isReadMethod,type ReadSource} from '../src/live-core.js';
+import {snapshot,historical,liveDataset,defaults,check,verifyReview} from '../src/core.js';
+import fresh from '../evidence/live-initial.json';
+import original from '../evidence/capture.json';
+import pilot from '../evidence/finalized-pilot.json';
+const current=parseCapture(fresh);
+test('fresh live sample exactly rechecks 16 historical configurations',()=>{const r=compareCaptures(snapshot,current);assert.equal(r.length,16);assert.ok(r.every(x=>x.status==='UNCHANGED'));assert.ok(current.blockNumber>snapshot.blockNumber)});
+test('review binds capture and cannot be verified against a different block',()=>{const d=liveDataset(fresh),r=check(defaults('12',d),d);assert.equal(r.comparison,'MATCH');assert.equal(r.evidence.block,String(current.blockNumber));assert.deepEqual(verifyReview(JSON.stringify(r),d),r);assert.throws(()=>verifyReview(JSON.stringify(r),historical),/recomputation/)});
+test('tampered checksum rejected',()=>assert.throws(()=>parseCapture({...fresh,payload:fresh.payload+' '}),/integrity/));
+test('rehashed wrong chain rejected',()=>assert.throws(()=>parseCapture(envelope({...current,chainId:1})),/metadata/));
+test('rehashed inconsistent block rejected',()=>{const c=structuredClone(current);c.records[0].snapshot={...c.records[0].snapshot,asOfBlock:c.blockNumber-1n};assert.throws(()=>parseCapture(envelope(c)),/coverage/)});
+test('enabled drift not misclassified as immutable change',()=>{const c=structuredClone(current);c.records[0].snapshot={...c.records[0].snapshot,enabled:!c.records[0].snapshot.enabled};assert.equal(compareCaptures(snapshot,c)[0].status,'ENABLED_CHANGED')});
+test('immutable config drift prevents use',()=>{const c=structuredClone(current);c.records[0].snapshot={...c.records[0].snapshot,configHash:('0x'+'ab'.repeat(32)) as `0x${string}`};assert.equal(compareCaptures(snapshot,c)[0].status,'IMMUTABLE_DRIFT');assert.throws(()=>liveDataset(envelope(c)),/blocked/)});
+test('missing historical IDs are explicitly NOT_RECHECKED',()=>{const c=structuredClone(current);c.ids=c.ids.slice(1);c.records=c.records.slice(1);assert.equal(compareCaptures(snapshot,c)[0].status,'NOT_RECHECKED')});
+test('same-block divergent hash refused',()=>assert.throws(()=>compareCaptures(snapshot,{...snapshot,blockHash:'0x'+'ab'.repeat(32)}),/chronology/));
+test('write methods are never allowlisted',()=>{for(const x of ['eth_sendRawTransaction','eth_sendTransaction','personal_sign','eth_sign','eth_signTypedData_v4','wallet_switchEthereumChain','eth_estimateGas'])assert.equal(isReadMethod(x),false);assert.equal(isReadMethod('eth_call'),true)});
+const fake=(i:number,overrides:Partial<ReadSource>={}):ReadSource=>({endpoint:rpcUrls[i],chainId:async()=>91342,finalized:async()=>({number:current.blockNumber,hash:current.blockHash}),block:async n=>({number:n,hash:current.blockHash}),verifyCore:async()=>{},nextId:async()=>current.nextConfigId,read:async(id,n)=>{const s=current.records.find(r=>r.id===id)!.snapshot;return {...structuredClone(s),asOfBlock:n}},...overrides});
+test('dual pilot produces four matched records, same operator witness',async()=>{const d=parseCapture(await collect([fake(0),fake(1)],undefined,undefined,'pilot'));assert.deepEqual(d.ids,[12n,13n,14n,15n]);assert.equal(d.witness?.readsCompared,4)});
+test('wrong chain refused before any Config reads',async()=>{let calls=0;await assert.rejects(collect([fake(0,{chainId:async()=>1,read:async()=>{calls++;throw Error()}}),fake(1)],undefined,undefined,'pilot'),/Chain mismatch/);assert.equal(calls,0)});
+test('disagreeing finalized block hashes refused',async()=>await assert.rejects(collect([fake(0),fake(1,{block:async n=>({number:n,hash:'0x'+'ff'.repeat(32)})})],undefined,undefined,'pilot'),/Block hash disagreement/));
+test('different config payload refuses entire capture',async()=>await assert.rejects(collect([fake(0),fake(1,{read:async(id,n)=>({...current.records.find(r=>r.id===id)!.snapshot,asOfBlock:n,enabled:false})})],undefined,undefined,'pilot'),/Config disagreement/));
+test('rate limit refuses entire capture',async()=>await assert.rejects(collect([fake(0),fake(1,{read:async()=>{throw Error('rate limit')}})],undefined,undefined,'pilot'),/rate limit/));
+test('final block recheck refuses changed hash',async()=>{let calls=0;await assert.rejects(collect([fake(0),fake(1,{block:async n=>({number:n,hash:++calls===1?current.blockHash:'0x'+'ff'.repeat(32)})})],undefined,undefined,'pilot'),/changed during/)});
+
+test('actual two-RPC GIWA pilot: four Configs match historical snapshot; 12 explicitly unobserved',()=>{
+ const d=liveDataset(pilot),rows=compareCaptures(snapshot,d.capture);
+ assert.equal(rows.filter(r=>r.status==='UNCHANGED').length,4);
+ assert.equal(rows.filter(r=>r.status==='NOT_RECHECKED').length,12);
+ assert.equal(d.capture.witness?.readsCompared,4);
+ assert.equal(check(defaults('12',d),d).comparison,'MATCH');
+});

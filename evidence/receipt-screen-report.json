@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "kind": "receipt-screen",
+  "captureSHA256": "2266978cbbe4f7a25e1cd3bcf218d1f532b6137685e8f4f8eadf619364534c86",
+  "observedAt": "2026-12-25T04:48:41.364Z",
+  "source": "https://sepolia-rpc.giwa.io",
+  "provenance": "Projection of actual v2 compounding capture c518435cc7c19f3e0a588b23939e89a90ac4a64a8bd49a9eee6862975b545d30; no new RPC requests",
+  "classification": "ALL_RECEIPTS_MATCHED",
+  "coverage": {
+    "requested": 1,
+    "matched": 1,
+    "success": 1,
+    "reverted": 0,
+    "unobserved": 0,
+    "refused": 0
+  },
+  "scope": "Single official GIWA operator RPC observations; receipt coordinates and reported finality only, not a receipt-trie, consensus or archive state proof. No wallet or new transactions. Generic receipt screening does not authenticate contract roles, token issuers, balances, fees or payments. Transfer-shaped logs are not proof of actual token value.",
+  "rows": [
+    {
+      "hash": "0xa7f4b82a46295808dfe8b00a9c394bafb8cd546ce8083bea89962ef13a5639ff",
+      "status": "RPC_SUCCESS_MATCHED",
+      "block": "36778823",
+      "blockHash": "0x3dab8e5ea1c5ccdaac58e415cf3a4ec9d71db9581103ff8fd25f2f761dfabc69",
+      "transactionIndex": 1,
+      "from": "0x13cd27a6e337097db858c9c4fa472fbad2f2c637",
+      "to": "0x1fd82a1beaff168bdefc790eb0f1a50f7c53b978",
+      "gasUsedRaw": "1763507",
+      "logCount": 41,
+      "transferShapes": [
+        {
+          "emitter": "0x4200000000000000000000000000000000000006",
+          "from": "0x1FD82a1BeAff168BdeFC790EB0f1A50f7C53b978",
+          "to": "0xe07348C01f9D8D67464cF62827f96832d4AD52d7",
+          "raw": "84",
+          "index": 0
+        },
+        {
+          "emitter": "0x10b3cc2fc981277ada576891cf649d0aba768b06",
+          "from": "0x1FD82a1BeAff168BdeFC790EB0f1A50f7C53b978",
+          "to": "0xe07348C01f9D8D67464cF62827f96832d4AD52d7",
+          "raw": "311138461538",
+          "index": 5
+        },
+        {
+          "emitter": "0x4200000000000000000000000000000000000006",
+          "from": "0x1FD82a1BeAff168BdeFC790EB0f1A50f7C53b978",
+          "to": "0xe07348C01f9D8D67464cF62827f96832d4AD52d7",
+          "raw": "13000000000000000",
+          "index": 7
+        },
+        {
+          "emitter": "0x10b3cc2fc981277ada576891cf649d0aba768b06",
+          "from": "0x1FD82a1BeAff168BdeFC790EB0f1A50f7C53b978",
+          "to": "0x6818A34e8590024129eA5cCc91a9bf65849E59af",
+          "raw": "155258092307693",
+          "index": 11
+        },
+        {
+          "emitter": "0x4200000000000000000000000000000000000006",
+          "from": "0x1FD82a1BeAff168BdeFC790EB0f1A50f7C53b978",
+          "to": "0x6818A34e8590024129eA5cCc91a9bf65849E59af",
+          "raw": "6487000000000000000",
+          "index": 12
+        },
+        {
+          "emitter": "0x10b3cc2fc981277ada576891cf649d0aba768b06",
+          "from": "0x6818A34e8590024129eA5cCc91a9bf65849E59af",
+          "to": "0x1EF92A6a9BB4bBed2b385Dd5E688F88e7965BCf8",
+          "raw": "155258092307693",
+          "index": 15
+        },
+        {
+          "emitter": "0x4200000000000000000000000000000000000006",
+          "from": "0x6818A34e8590024129eA5cCc91a9bf65849E59af",
+          "to": "0x1EF92A6a9BB4bBed2b385Dd5E688F88e7965BCf8",
+          "raw": "6487000000000000000",
+          "index": 16
+        }
+      ]
+    }
+  ]
+}

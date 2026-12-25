@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import capture from '../evidence/compounding-capture.json';
+import {inspectCompounding,compoundingQueries,compounding} from '../src/compounding.js';
+import {seal} from '../src/receipt-core.js';
+const edit=(id:string,fn:(x:any)=>void)=>{const b=JSON.parse(capture.payload);fn(b.records.find((r:any)=>r.id===id));return seal(b)};
+const stage=(id:string,env=capture)=>inspectCompounding(env).stages.find(s=>s.id===id)!;
+test('compounding fixture fresh receipt and exact-block states',()=>{const r=inspectCompounding(capture);assert.equal(r.classification,'MATCHED_CAPTURE');assert.equal(r.coverage.requests,compoundingQueries.length);assert.equal(r.coverage.matchedStages,5);assert.equal(stage('migrationReceipt').details.canonicalPool.toLowerCase(),compounding.pool.toLowerCase());assert.equal(stage('registeredAfter').details.status,'3 / Migrated')});
+test('compounding uses historical adapter, not KGPT adapter',()=>{assert.equal(stage('registeredAfter').details.adapter,compounding.adapter)});
+test('rehashed wrong receipt coordinates refused',()=>assert.equal(stage('migrationReceipt',edit('receipt',r=>r.result.blockHash='0x'+'1'.repeat(64))).status,'REFUSED'));
+test('missing or wrong registration cannot certify migrated pool',()=>assert.equal(stage('registeredAfter',edit('registered',r=>r.result='0x'+'0'.repeat(64))).status,'REFUSED'));
+test('prior header continuity checked before readiness',()=>assert.equal(stage('readyBefore',edit('beforeHeader',r=>r.result.hash='0x'+'0'.repeat(64))).status,'REFUSED'));
+test('wrong pool quote asset refused',()=>assert.equal(stage('assetPair',edit('pool.quoteToken',r=>r.result='0x'+'0'.repeat(64))).status,'REFUSED'));
+test('recheck hash mismatch downgrades whole report',()=>assert.equal(inspectCompounding(edit('recheck',r=>r.result.hash='0x'+'1'.repeat(64))).classification,'INCOMPLETE_OR_REFUSED'));
+test('receipt status and log provenance checked',()=>{assert.equal(stage('migrationReceipt',edit('receipt',r=>r.result.status='0x0')).status,'REFUSED');assert.equal(stage('migrationReceipt',edit('receipt',r=>r.result.logs[0].removed=true)).status,'REFUSED')});
+test('incomplete compounding capture not rescued from bundle',()=>{const b=JSON.parse(capture.payload);b.records=b.records.slice(0,4);const r=inspectCompounding(seal(b));assert.equal(r.classification,'INCOMPLETE_OR_REFUSED');assert.ok(r.stages.some(s=>s.status==='UNOBSERVED'))});
+test('unapproved query sequence refused',()=>assert.throws(()=>inspectCompounding(edit('chain',r=>r.method='eth_sendTransaction')),/query mismatch/));

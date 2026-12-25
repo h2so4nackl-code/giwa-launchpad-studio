@@ -1,0 +1,118 @@
+{
+  "source": "https://github.com/AmmoraLabs/ammora-examples/blob/f3867bb41b34515b4b816641e19a657303497345/docs/FRESH-PARTNER-GIWA-039.md",
+  "executionSource": {
+    "repository": "https://github.com/AmmoraLabs/ammora-examples",
+    "commit": "35b67bd042153fbe3386bad1a4f683b23b3db347",
+    "tree": "223c0ee7cfd271982b2c6c36cffbc8e51f3a5229",
+    "SDK": "0.3.9",
+    "SDKRuntimeSHA256": "b511c00514e90aaf18f52f29833f5eda72423659bd34e5f80bce46ba3489b3ad",
+    "lockfileSHA256": "686a9efa94984260e0c1ad0a6980616bce7dc7a4225bb920b0006e13788c97bf",
+    "environment": "Node24.18.0/macOS arm64; anonymous fresh clone and npm ci --ignore-scripts"
+  },
+  "chainId": 91342,
+  "contracts": {
+    "config": {
+      "id": "25",
+      "hash": "0xdddfff9e47ef1b8e950f6e1302923c280da3c80dda4198fa1a61b4b27bbeca93"
+    },
+    "token": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+    "curve": "0xCc803Eb81b7Cf3a71dBF17d25E342e45F17be209",
+    "pool": "0xD912Fa18061E5665136AE5dBc002aDa0fc0D3c28",
+    "manager": "0x089163706d9956d7baeCeDF4eAb4aD6CcE7Ca2D6",
+    "LPTokenIds": [
+      "35",
+      "36",
+      "37"
+    ]
+  },
+  "beneficiary": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+  "quoteToken": "0x4200000000000000000000000000000000000006",
+  "rows": [
+    {
+      "id": "config",
+      "hash": "0x646d114e693fe58d4b64354448e415833f0c0312430969fddc72d50cc92a8385",
+      "blockNumber": "40471009",
+      "blockHash": "0x4ff4d4c77436813541fb549536d556b57bef729da1dad75a73853e8e755c8d4b",
+      "nonce": 2092
+    },
+    {
+      "id": "launch",
+      "hash": "0xe7e60b5c7edd591ef69f7d05f77c56829ae9f7dc0b32d6fdecb02a1c61bfb93b",
+      "blockNumber": "40471062",
+      "blockHash": "0x96c13d5623f8f57f3eb1b33c38ce8b8385795ec2d53777566e51e03f67306ca1",
+      "nonce": 2093
+    },
+    {
+      "id": "buy",
+      "hash": "0xcb02b80e544b56c5c9bfc2d103e8b8d0da697ebc800519eb4376b0b038c4083c",
+      "blockNumber": "40471204",
+      "blockHash": "0x71e6c996270a2df805ca41d1748b9b507a1c266b97ddbb19077ef1ea8ec6f1fd",
+      "nonce": 2095
+    },
+    {
+      "id": "sell",
+      "hash": "0xbd511feb606f44fb780060d4678c0916139b46894d9ba0e2fa69160e52422655",
+      "blockNumber": "40471349",
+      "blockHash": "0xd5d7fef6dfb86744d1da57556fd8c8ee4453fa141ef3e8c93e96be12ba630c29",
+      "nonce": 2097
+    },
+    {
+      "id": "terminal",
+      "hash": "0x12d1e4c020c8b56819d9f6010e82c4e8a8c1855aebfb0bcdab9c2a8a013f2c90",
+      "blockNumber": "40471496",
+      "blockHash": "0xc9f2d2b47b18258fd2418e9bae28eebbda2b10b69be1855ef4a0dc6d7d6292ea",
+      "nonce": 2099
+    },
+    {
+      "id": "migrate",
+      "hash": "0x433f2c803f3dbb3b1d9090b3da848f7b7e35304346cafb9ab753a4d90601b276",
+      "blockNumber": "40471573",
+      "blockHash": "0x7a09c8c3c55356d021796ab445f55a7a7387afe6e84162f69cf82cb748dbe319",
+      "nonce": 2100
+    },
+    {
+      "id": "poolBuy",
+      "hash": "0xd8cffa8f41120ec583f1a85e49738128587b06d8745d1721c6dc69e4feca8e25",
+      "blockNumber": "40471746",
+      "blockHash": "0x0a25eb21606e6a1140110d2078350b00159c43762273584bb7cccd4eda9aa893",
+      "nonce": 2102
+    },
+    {
+      "id": "poolSell",
+      "hash": "0x74914d0c0fbb4b3f53bc7e68cd0099d50da1cfbb77f2341cc89be3dde5a7d85d",
+      "blockNumber": "40471909",
+      "blockHash": "0x4857f73fb47ad95b6832e4a8a767c30c47eae63811907a937f65fb213436ce96",
+      "nonce": 2104
+    },
+    {
+      "id": "quoteClaim",
+      "hash": "0xd53386a278eacc29c4cf0f43c81898bf30ea9c2cc4dfd973c62174e6e2c3db49",
+      "blockNumber": "40471987",
+      "blockHash": "0xf97e12a2de24fda5ee0d950ac3652d9aacc25e37766153eac7084a6c0838d5f3",
+      "nonce": 2105
+    },
+    {
+      "id": "baseClaim",
+      "hash": "0xaacaf278dfcd58f3ecc9bdfe7255d60f6fc9c2799aefc623bc5c7d98857ca23d",
+      "blockNumber": "40472064",
+      "blockHash": "0x951320ead0f28ad6b12c010c79f1344507a36517c09df0b8d3bb3f6b92d6c9f4",
+      "nonce": 2106
+    }
+  ],
+  "claims": [
+    {
+      "beneficiary": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "payout": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "token": "0x4200000000000000000000000000000000000006",
+      "netAmountRaw": "7232101895479",
+      "grossAmountRaw": "7232101895479"
+    },
+    {
+      "beneficiary": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "payout": "0x13cD27a6E337097dB858C9C4FA472FbAd2F2c637",
+      "token": "0xeFD0b74cB733534D6554894c0FdF5931a711BCFB",
+      "netAmountRaw": "20408163",
+      "grossAmountRaw": "20408163"
+    }
+  ]
+}
